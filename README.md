@@ -16,13 +16,12 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Auteur:
-  Sanne 't Hooft (vervangen door jouw naam)
+ Loïs Metzelaar
 
   #### Je startniveau:
-  hier je startniveau (kies uit zwart, rood óf blauw)
-
+Blauw
   #### Je focus:
-  hier je focus (kies uit responsive óf surface plane)
+Responisve
  
 </details>
 
@@ -37,15 +36,23 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   ### Je opdracht:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
-
+https://trainmore.com/nl-NL/ 
   #### Screenshot(s) van de eerste pagina (small screen): 
   hier de naam van de pagina  
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  
+<img width="688" height="3000" alt="homepage-deel4" src="https://github.com/user-attachments/assets/a56e9ead-4360-4020-bfeb-be1ccb31652a" />
+<img width="688" height="3000" alt="homepage-deel3" src="https://github.com/user-attachments/assets/f46470b6-a80f-4927-94c4-97e5d0dabcbd" />
+<img width="688" height="3000" alt="homepage-deel2" src="https://github.com/user-attachments/assets/a4b9b6a1-c900-491e-a5f4-8c95acde31fe" />
+<img width="688" height="3000" alt="homepage-deel1" src="https://github.com/user-attachments/assets/405e93a3-e45a-48b5-8036-34fa0cb11749" />
 
   #### Screenshot(s) van de tweede pagina (small screen):
   hier de naam van de pagina  
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
- 
+<img width="600" height="5000" alt="personal-training-deel1" src="https://github.com/user-attachments/assets/aac9a6a1-9f95-4602-a9b5-612bb45a8ea5" /><img width="600" height="5000" alt="personal-training-deel4" src="https://github.com/user-attachments/assets/1f412f4b-1e40-48f7-bcdc-b7b7b1bd6fd2" />
+<img width="600" height="5000" alt="personal-training-deel3" src="https://github.com/user-attachments/assets/7c5df1fb-2bac-4eb7-b932-28ae019c876a" />
+<img width="600" height="5000" alt="personal-training-deel2" src="https://github.com/user-attachments/assets/1abad458-506d-4dcd-9e6a-a1b8c26c75d5" />
+
 </details>
 
 
@@ -67,7 +74,12 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 <details>
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
-  ### de hele pagina: 
+  ### de hele pagina: ![Uploading homepage-deel2.png…]()
+<img width="688" height="3000" alt="homepage-deel1" src="https://github.com/user-attachments/assets/254ea53c-ceb0-42e1-bce0-29fd8ab7ec0c" />
+
+
+![Uploading Breakdown schets FED - Frame1.jpg…]()
+
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
 
   ### dynamisch deel (bijv menu): 
