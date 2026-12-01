@@ -38,8 +38,7 @@ Responisve
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 https://trainmore.com/nl-NL/ 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+Homepage
   
 <img width="688" height="3000" alt="homepage-deel4" src="https://github.com/user-attachments/assets/a56e9ead-4360-4020-bfeb-be1ccb31652a" />
 <img width="688" height="3000" alt="homepage-deel3" src="https://github.com/user-attachments/assets/f46470b6-a80f-4927-94c4-97e5d0dabcbd" />
@@ -47,8 +46,8 @@ https://trainmore.com/nl-NL/
 <img width="688" height="3000" alt="homepage-deel1" src="https://github.com/user-attachments/assets/405e93a3-e45a-48b5-8036-34fa0cb11749" />
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+Personal training
+
 <img width="600" height="5000" alt="personal-training-deel1" src="https://github.com/user-attachments/assets/aac9a6a1-9f95-4602-a9b5-612bb45a8ea5" /><img width="600" height="5000" alt="personal-training-deel4" src="https://github.com/user-attachments/assets/1f412f4b-1e40-48f7-bcdc-b7b7b1bd6fd2" />
 <img width="600" height="5000" alt="personal-training-deel3" src="https://github.com/user-attachments/assets/7c5df1fb-2bac-4eb7-b932-28ae019c876a" />
 <img width="600" height="5000" alt="personal-training-deel2" src="https://github.com/user-attachments/assets/1abad458-506d-4dcd-9e6a-a1b8c26c75d5" />
